@@ -1,3 +1,6 @@
+
+[Live Demo] --> https://ai-interviewassistant.netlify.app/
+
 ==> AI Interview Assistant is a web application that simulates a real-time technical interview using Google Gemini AI.
 
 -->> Candidates start by uploading their resume (PDF/DOCX), and the system automatically extracts their name, email, and phone number. If any details are missing, the chatbot asks for them interactively.
