@@ -1,0 +1,5 @@
+{
+  "name": "AI Interview Assistant",
+  "description": "An AI-powered interview assistant that conducts timed interviews with candidates, evaluates their responses, and provides a dashboard for interviewers to review performance.",
+  "requestFramePermissions": []
+}
